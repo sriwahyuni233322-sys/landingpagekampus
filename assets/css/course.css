@@ -1,0 +1,510 @@
+/* === Hero Course === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* HERO COURSE SECTION  */
+.hero-course {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    background: url('../img/Background3.jpeg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 100px;
+}
+
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(70, 40, 20, 0.55); 
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+.breadcrumb {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+    font-weight: 700;
+    margin-top: 6px;
+    margin-bottom: 20px;
+}
+
+/* SEARCH BOX */
+.search-box {
+    width: 430px;
+    height: 45px;
+    background: white;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    gap: 10px;
+    margin: 0 auto;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-icon {
+    font-size: 18px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 600px) {
+    .hero-course {
+        height: 260px;
+    }
+    .hero-content h1 {
+        font-size: 30px;
+    }
+    .search-box {
+        width: 80%;
+    }
+} 
+
+/* === NAVBAR === */
+.navbar {
+  background-color: #b84729;
+  padding: 15px 2%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+.logo span {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* Container untuk menu dan tombol */
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 80%;
+  gap: 30px;
+}
+
+/* Menu utama */
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin: 0;
+  margin-left: auto;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #f7a31b;
+}
+
+/* Tombol Sign In dan Log On */
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  
+}
+
+.btn-signin,
+.btn-signup {
+  padding: 6px 16px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* Sign In */
+.btn-signin {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+.btn-signin:hover {
+  background: #fff;
+  color: #b84729;
+}
+
+/* Log On */
+.btn-signup {
+  background: #f7a31b;
+  border: 2px solid #f7a31b;
+  color: #0b2c3f;
+}
+.btn-signup:hover {
+  background: #fff;
+  color: #f7a31b;
+}
+/* Sticky Shadow saat Scroll */
+.header.scrolled .navbar {
+  background-color: #0a2536; 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-buttons {
+    gap: 10px;
+  }
+
+  .btn-signin,
+  .btn-signup {
+    font-size: 13px;
+    padding: 7px 15px;
+  }
+}
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+}
+
+/* ===== OUR COURSES SECTION ===== */
+/* ==== STATISTIK ==== */
+.course-section {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 20px 0;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.course-box i {
+    font-size: 40px;
+    color: #ff8800;
+}
+
+.course-box h3 {
+    margin: 5px 0;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.course-box p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ==== DESKRIPSI ==== */
+.desc {
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+    margin-top: 10px;
+    color: #555;
+    padding: 0 20px;
+    font-size: 15px;
+}
+
+/* ==== TITLE FAKULTAS ==== */
+.faculty-title {
+    margin-top: 25px;
+    margin-left: 225px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* ==== KARTU PRODI ==== */
+.prodi-section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.prodi-card {
+    width: 260px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.prodi-card:hover {
+    transform: translateY(-5px);
+}
+
+.prodi-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #ffcc00;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+.badge-1 {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #ea6016;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+.prodi-card h3 {
+    font-size: 17px;
+    margin: 10px 15px 0 15px;
+    font-weight: 600;
+}
+
+.prodi-card p {
+    color: #777;
+    font-size: 13px;
+    margin: 5px 15px 15px 15px;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+    .stats-section {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .prodi-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .prodi-card {
+        width: 90%;
+        max-width: 330px;
+    }
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background-color: #0b2c3f;
+  color: #fff;
+  padding-top: 60px;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  padding: 0 8% 60px;
+}
+
+/* Kolom Footer */
+.footer-column {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.footer-column:hover {
+  transform: translateY(-5px);
+  opacity: 0.95;
+}
+
+/* Judul Kolom */
+.footer-column h3 {
+  font-size: 18px;
+  color: #f7a31b;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.footer-column h3::after {
+  content: '';
+  display: block;
+  width: 35px;
+  height: 2px;
+  background: #f7a31b;
+  margin-top: 5px;
+}
+
+/* Teks dan Link */
+.footer-column p,
+.footer-column a {
+  color: #ddd;
+  font-size: 14px;
+  line-height: 1.6;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-column a:hover {
+  color: #f7a31b;
+  transform: translateX(5px);
+}
+
+/* About Section */
+.footer-column.about p {
+  margin-bottom: 20px;
+}
+
+/* Ikon Sosial */
+.social-icons a {
+  display: inline-block;
+  background: #f7a31b;
+  color: #0b2c3f;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  border-radius: 50%;
+  text-align: center;
+  margin-right: 10px;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+  background: #fff;
+  color: #0b2c3f;
+  transform: scale(1.1);
+}
+
+/* Our Links */
+.footer-column.links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column.links ul li {
+  margin-bottom: 10px;
+}
+
+/* Latest Post */
+.footer-column.posts .post-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.footer-column.posts .post-item:hover {
+  transform: translateX(5px);
+}
+
+.footer-column.posts .post-item img {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  margin-right: 10px;
+  object-fit: cover;
+}
+
+.footer-column.posts .post-text a {
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  display: block;
+}
+
+.footer-column.posts .post-text a:hover {
+  color: #f7a31b;
+}
+
+.footer-column.posts .post-text span {
+  font-size: 12px;
+  color: #f7a31b;
+}
+
+/* Contact */
+.footer-column.contact p {
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+}
+
+.footer-column.contact p:hover {
+  transform: translateX(5px);
+}
+
+.footer-column.contact i {
+  color: #f7a31b;
+  margin-right: 8px;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  background: #f7a31b;
+  text-align: center;
+  padding: 15px 10px;
+  color: #0b2c3f;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .footer-container {
+    padding: 0 5% 40px;
+  }
+
+  .footer-column h3 {
+    font-size: 16px;
+  }
+
+  .footer-bottom {
+    font-size: 13px;
+  }
+}

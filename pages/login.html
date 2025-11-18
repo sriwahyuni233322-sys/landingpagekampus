@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Login - Cyberian University</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/login.css">
+
+<!-- AOS Animation -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+</head>
+
+<body>
+
+<div class="login-container">
+    <div class="login-box" data-aos="zoom-in">
+
+        <h2>Welcome Back</h2>
+        <p class="subtitle">Masukkan akun untuk melanjutkan</p>
+
+        <form action="#" class="login-form">
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" placeholder="Masukkan email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" placeholder="Masukkan password" required>
+            </div>
+
+            <button type="submit" class="btn-login">Login</button>
+
+            <p class="bottom-text">
+                Belum punya akun?  
+                <a href="signup.html">Sign In</a>
+            </p>
+        </form>
+
+    </div>
+</div>
+
+<!-- AOS JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>AOS.init({ duration: 900, once: true });</script>
+
+</body>
+</html>
